@@ -16,11 +16,10 @@ keywords = [
 +++
 
 <aside class="announcement-banner" style="padding-top: 7pt; padding-bottom: 7pt">
-  <strong>Bible Study: 2nd and 4th Fridays of each month</strong>
+  <strong>Bible Study: 2nd Friday of December</strong>
   <br>
-  Upcoming: Sept 25th, Oct 9th, and Oct 23rd at 1 pm<br>
-  in the Reading Room. We'll discuss successive chapters  <br>
-  from the gospel of Mark, chapter 10 on.<br>
+  December 11th at 1 pm in the Reading Room.<br>
+  We'll discuss chapter 13 from the gospel of Mark.<br>
 </aside>
 
 
