@@ -29,10 +29,10 @@ Park in the church lot. Please ring or knock.
 <section>
 
 <aside class="announcement-banner">
-  <strong>Upcoming Bible Study: 2nd Friday of December</strong>
+  <strong>Upcoming Bible Study: Thursday, December 10th</strong>
   <br>
-  December 11th at 1 pm in the Reading Room.<br>
-  We'll discuss chapter 13 from the gospel of Mark.<br>
+  December 10th at 1 pm in the Reading Room.<br>
+  We'll discuss chapter 14 from the gospel of Mark.<br>
 </aside>
 
 # Christian Science Reading Room
