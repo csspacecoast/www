@@ -21,18 +21,18 @@ keywords = [
   We'll discuss chapter 14 from the gospel of Mark.<br>
 </aside>
 
-<aside class="announcement-banner" style="padding-top: 7pt; padding-bottom: 7pt">
-  <strong>You are invited to a talk titled <br>  
+<aside class="announcement-banner-blue" style="padding-top: 7pt; padding-bottom: 7pt">
+  <strong>Local Christian Science Event</strong> <br>  
   "Is Jesus' Healing Work a Model for Today?" <br>
   by Alexandre Fischer of Gan, France on January 31, 2027 <br>
   at 4 pm in Cocoa, FL. <br>
-  Click this link for more info: <br>
+  <!-- Click this link for more info: <br> -->
 
 {% button(url="https://cschurchcocoatoday.com/healing-lecture/") %}
-Talk Info: Is Jesus' Healing Work A Model for Today?
+Click for Event Info: Is Jesus' Healing Work A Model for Today?
 {% end %}
-
 </aside>
+
 
 
 
