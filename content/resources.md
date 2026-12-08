@@ -12,6 +12,15 @@ path = "/resources/"
 
 ## Christian Science Lectures
 
+Our church and the Cocoa Christian Science church <br> 
+invite you to a talk on January 31, 2027 at 4 pm in Cocoa. <br> 
+"Is Jesus' Healing Work A Model for Today?" <br>
+See this link for more info:
+
+{% button(url="https://cschurchcocoatoday.com/healing-lecture/") %}
+Talk Info: Is Jesus' Healing Work A Model for Today?
+{% end %}
+
 Many lectures are happening each week around the world, and some are broadcast
 online. You can use ChristianScience.com's
 <a href="https://www.christianscience.com/find-us/find-a-lecture" rel="external">Find a lecture</a>
@@ -22,6 +31,7 @@ to filter the list.
 {% button(url="https://www.christianscience.com/find-us/find-a-lecture") %}
 Find an upcoming lecture
 {% end %}
+
 
 ## Spiritual Resources
 
